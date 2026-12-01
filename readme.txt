@@ -2,7 +2,7 @@
 Contributors: rafaelminuesa
 Tags: dashboard, admin, quick-access, buttons, customization
 Requires at least: 5.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 3.1.6
 License: GPLv2 or later
